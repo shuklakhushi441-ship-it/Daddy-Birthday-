@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Daddy ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff0d6, #f8d9e8);
+    font-family: Georgia, serif;
+    color: #4b3940;
+}
+
+.container {
+    width: 90%;
+    max-width: 430px;
+    margin: 30px auto;
+    padding: 30px 22px;
+    background: rgba(255,255,255,0.88);
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(80,40,70,0.15);
+}
+
+.heart {
+    font-size: 55px;
+    animation: beat 1.4s infinite;
+}
+
+h1 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 27px;
+    border: none;
+    border-radius: 30px;
+    background: #b86b82;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.hidden {
+    display: none;
+}
+
+.message {
+    margin-top: 25px;
+    animation: show 1s ease;
+}
+
+.photos {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.photos img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: 300px;
+    object-fit: cover;
+    margin: 18px auto;
+    padding: 6px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.final-heart {
+    font-size: 55px;
+    margin: 15px 0;
+    animation: floatHeart 2s ease-in-out infinite;
+}
+
+.sparkle {
+    font-size: 25px;
+    letter-spacing: 10px;
+    animation: sparkle 1.5s infinite alternate;
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatHeart {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.4;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">❤️</div>
+
+    <h1>Hey Daddy... ✨</h1>
+
+    <p>
+        I made a little something for you.
+        <br><br>
+        It's not much...
+        <br>
+        but it comes straight from my heart. ❤️
+    </p>
+
+    <button onclick="openSurprise()">
+        Open Your Surprise 🎁
+    </button>
+
+
+    <div id="surprise" class="hidden message">
+
+        <div class="sparkle">✨ ✨ ✨</div>
+
+        <h1>Happy Birthday Daddy! 🎂❤️</h1>
+
+        <p>
+            Today is a special day because
+            it is the day you came into this world.
+            <br><br>
+            Thank you for always being there,
+            for your love, your support,
+            and for all the little things
+            you do that sometimes go unnoticed. ❤️
+        </p>
+
+
+        <div class="photos">
+
+            <h2>Some Beautiful Memories ❤️</h2>
+
+            <img src="Photo1.jpg" alt="Memory 1">
+            <img src="Photo2.jpg" alt="Memory 2">
+            <img src="Photo3.jpg" alt="Memory 3">
+            <img src="Photo4.jpg" alt="Memory 4">
+            <img src="Photo5.jpg" alt="Memory 5">
+
+        </div>
+
+
+        <button onclick="nextMessage()">
+            One More Thing 💌
+        </button>
+
+    </div>
+
+
+    <div id="final" class="hidden message">
+
+        <div class="sparkle">✨ ✨ ✨</div>
+
+        <div class="final-heart">❤️</div>
+
+        <h1>For My Daddy ❤️</h1>
+
+        <p>
+            And before this little surprise ends... ❤️
+            <br><br>
+
+            I just want you to know that
+            you mean more to me than words can ever explain.
+            <br><br>
+
+            You have given me so many reasons
+            to smile, so many lessons to learn,
+            and so many memories to treasure.
+            <br><br>
+
+            I may not always say it,
+            but I am truly grateful to have you as my Daddy. ❤️
+            <br><br>
+
+            Thank you for everything.
+            <br><br>
+
+            <b>
+                Happy Birthday, Daddy! 🎂❤️
+                <br>
+                Love you always. ✨
+            </b>
+        </p>
+
+        <div class="sparkle">✨ ✨ ✨</div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function openSurprise() {
+    document.getElementById("surprise").classList.remove("hidden");
+}
+
+function nextMessage() {
+    document.getElementById("final").classList.remove("hidden");
+}
+
+</script>
+
+</body>
+</html>
